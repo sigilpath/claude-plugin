@@ -1,0 +1,15 @@
+{
+  "name": "sigilpath",
+  "description": "SigilPath tools for NICE CXone Studio script authors.",
+  "owner": {
+    "name": "SigilPath",
+    "url": "https://sigilpath.com"
+  },
+  "plugins": [
+    {
+      "name": "sigilpath",
+      "source": "./sigilpath",
+      "description": "Check NICE CXone Desktop Studio scripts for import-blocking structure problems, flow bugs, and readability issues, using the SigilPath checking service."
+    }
+  ]
+}

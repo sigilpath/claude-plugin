@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sigilpath": {
+      "type": "http",
+      "url": "https://mcp.sigilpath.com/mcp"
+    }
+  }
+}

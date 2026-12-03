@@ -1,0 +1,13 @@
+{
+  "name": "sigilpath",
+  "displayName": "SigilPath Studio Script Checks",
+  "description": "Check NICE CXone Desktop Studio scripts for import-blocking structure problems, flow bugs, and readability issues, using the SigilPath checking service.",
+  "version": "0.1.0",
+  "author": {
+    "name": "SigilPath",
+    "url": "https://sigilpath.com"
+  },
+  "homepage": "https://sigilpath.com",
+  "license": "MIT",
+  "keywords": ["nice-cxone", "studio", "ivr", "contact-center", "lint"]
+}
